@@ -19,6 +19,7 @@ Three notebooks, in the order they were written:
 ## Media
 
 - `ref_stage1_final.mp4`, `ref_stage3_final.mp4`, `ref_stage6v2_final.mp4`: stage results
+- `platform_jump.mp4`, `platform_jump_side.mp4`: platform jump, two camera angles
 - `deploy_final.mp4`, `deploy_platform.mp4`: final policies
 - `h25cm_side.mp4` ... `h50cm_side.mp4`: jumps at different target heights
 - `sweep_heatmap.png`, `sweep_lines.png`: platform height x friction sweep

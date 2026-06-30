@@ -6,6 +6,7 @@ Playground has no Go2 locomotion package, so the model comes from MuJoCo Menager
 
 ## Media
 
+- `stairs_climb.mp4`: climbing onto raised steps
 - `stairs_stage1_flat.mp4`: flat-ground trot
 - `stairs_stage2_bank.mp4`: training on the staircase bank
 - `deploy_block0-3.mp4`: final policy on each staircase

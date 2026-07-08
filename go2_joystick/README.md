@@ -6,6 +6,7 @@ It also trains walk, trot and run gait variants from the base checkpoint, and ch
 
 ## Media
 
+- `walk_and_turn.mp4`: walking and turning on joystick commands
 - `walk.mp4`, `trot.mp4`, `run.mp4`: gait variants
 - `episode_reward.png`, `reward_terms.png`, `episode_length.png`: training curves
 - `routine_timeline.png`: commands and velocities over a chained routine

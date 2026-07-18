@@ -10,6 +10,8 @@ A Unitree D1 arm mounted on the Go2, built from the D1 MJCF and the meshes in `d
 
 ## Media
 
+- `arm_reach.mp4`, `arm_poses.mp4`: reaching a target, cycling through arm poses
+- `multi_robot.mp4`: several robots walking in pairs
 - `chained_routine.mp4`: walking and arm motions chained in one rollout
 - `arm_command_*.mp4`, `arm_targets.mp4`: arm reaching commanded poses
 - `ik_figure8.mp4`, `figure8_grasp.mp4`: end-effector figure-8

@@ -16,10 +16,10 @@ Tasks covered:
 
 | | |
 |---|---|
-| ![Go1 jump onto platform](docs/gifs/go1_jump_platform.gif) <br> Go1 jumping onto a platform | ![Go1 jump 50 cm](docs/gifs/go1_jump_50cm.gif) <br> Go1 jump, 50 cm target |
-| ![Go1 stairs](docs/gifs/go1_stairs.gif) <br> Go1 climbing stairs | ![Go2 stairs](docs/gifs/go2_stairs.gif) <br> Go2 on one of the bank staircases |
-| ![Go2 joystick](docs/gifs/go2_joystick.gif) <br> Go2 joystick trot | ![Go2 arm routine](docs/gifs/go2_arm_routine.gif) <br> Go2 + D1 chained routine |
-| ![Go2 arm figure-8](docs/gifs/go2_arm_figure8.gif) <br> End-effector figure-8 (IK) | ![Two robots](docs/gifs/go2_arm_two_robots.gif) <br> Two Go2 + arm robots |
+| ![Go1 platform jump](docs/gifs/go1_platform_jump.gif) <br> Go1 jumping onto a platform | ![Go1 platform jump, side](docs/gifs/go1_platform_jump_side.gif) <br> Same jump, second angle |
+| ![Go1 stairs](docs/gifs/go1_stairs.gif) <br> Go1 climbing stairs | ![Go2 stairs](docs/gifs/go2_stairs.gif) <br> Go2 climbing onto raised steps |
+| ![Go2 walk](docs/gifs/go2_walk.gif) <br> Go2 walking and turning on joystick commands | ![Go2 multi](docs/gifs/go2_multi.gif) <br> Several Go2 + arm robots walking in pairs |
+| ![Go2 arm reach](docs/gifs/go2_arm_reach.gif) <br> Go2 + D1 arm reaching for a target | ![Go2 arm poses](docs/gifs/go2_arm_poses.gif) <br> Go2 + D1 arm cycling through poses |
 
 Full-length videos and plots are in each folder's `media/`.
 
